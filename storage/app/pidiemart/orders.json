@@ -1,0 +1,23 @@
+[
+    {
+        "status": "selesai",
+        "updated_at": "2026-12-19 15:19:59",
+        "id": "ORD-HTIQKLQF",
+        "buyer_id": "USR-94WREIP3",
+        "store_id": "STR-KXGDK0WT",
+        "address_id": null,
+        "recipient": "Quratul Naiva",
+        "phone": "083854977078",
+        "delivery_address": "Desa Mee Lampoih Saka, Kec Peukan Baro, Kabupaten Pidie. Di depan MIN 40 Pidie",
+        "delivery_kecamatan": "Peukan Baro",
+        "delivery_lat": 5.308918262411554,
+        "delivery_lng": 95.96346823102859,
+        "delivery_type": "antar",
+        "subtotal": 86000,
+        "delivery_fee": 23500,
+        "total": 109500,
+        "checkout_token": "2f982d17-fea9-45d9-a85d-12d2e8c3bbbd",
+        "note": null,
+        "created_at": "2026-12-19 14:51:39"
+    }
+]

@@ -1,0 +1,101 @@
+[
+    {
+        "id": "CAT-5GHP3LBO",
+        "name": "Sayur & Buah",
+        "nama": "Sayur & Buah",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:55:56",
+        "updated_at": "2026-12-18 12:55:56"
+    },
+    {
+        "id": "CAT-GAHXUSCQ",
+        "name": "Daging & Seafood",
+        "nama": "Daging & Seafood",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:56:13",
+        "updated_at": "2026-12-18 12:56:13"
+    },
+    {
+        "id": "CAT-QJPTTN3V",
+        "name": "Sembako",
+        "nama": "Sembako",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:56:28",
+        "updated_at": "2026-12-18 12:56:28"
+    },
+    {
+        "id": "CAT-6BL0BDJK",
+        "name": "Makanan & Camilan",
+        "nama": "Makanan & Camilan",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:56:44",
+        "updated_at": "2026-12-18 12:56:44"
+    },
+    {
+        "id": "CAT-XRFG9SID",
+        "name": "Minuman",
+        "nama": "Minuman",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:56:57",
+        "updated_at": "2026-12-18 12:56:57"
+    },
+    {
+        "id": "CAT-60WMEBLF",
+        "name": "Kebutuhan Rumah",
+        "nama": "Kebutuhan Rumah",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:57:15",
+        "updated_at": "2026-12-18 12:57:15"
+    },
+    {
+        "id": "CAT-SDS3NIJ6",
+        "name": "Kecantikan & Kesehatan",
+        "nama": "Kecantikan & Kesehatan",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:57:29",
+        "updated_at": "2026-12-18 12:57:29"
+    },
+    {
+        "id": "CAT-IMWU6WUL",
+        "name": "Fashion",
+        "nama": "Fashion",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:57:44",
+        "updated_at": "2026-12-18 12:57:44"
+    },
+    {
+        "id": "CAT-EBVJPBJ3",
+        "name": "Elektronik",
+        "nama": "Elektronik",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:57:58",
+        "updated_at": "2026-12-18 12:57:58"
+    },
+    {
+        "id": "CAT-MPGQMAOR",
+        "name": "Lainnya",
+        "nama": "Lainnya",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 12:58:10",
+        "updated_at": "2026-12-18 12:58:10"
+    },
+    {
+        "id": "CAT-V7SGMCBC",
+        "name": "Buku & Alat Tulis",
+        "nama": "Buku & Alat Tulis",
+        "sort_order": 0,
+        "urutan": 0,
+        "created_at": "2026-12-18 13:08:31",
+        "updated_at": "2026-12-18 13:08:31"
+    }
+]
